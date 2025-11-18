@@ -6,3 +6,45 @@ body {
   font-family: var(--font-family);
   font-size: var(--font-size-base);
 }
+.footerjob {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: rgb(255, 255, 255);
+}
+
+.footerjob > * {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footerjob .BOX {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #e38af0; /* colore diverso per vedere il distacco */
+  border-radius: 6px;
+}
+.footerjob .footer-menu {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #e38af0; /* colore diverso per vedere il distacco */
+  border-radius: 6px;
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+.footerjob .footer-socials {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #e38af0; /* colore diverso per vedere il distacco */
+  border-radius: 6px;
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
